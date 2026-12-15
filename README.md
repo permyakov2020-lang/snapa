@@ -3,7 +3,7 @@
 [SnapA](https://snapa.pro/) records screen walkthroughs with a camera overlay, captures scrolling screenshots and finds text in clipboard images.
 
 <p align="center">
-  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><img src="snapa-download.png" width="244" alt="Download SnapA 2.0 for Mac (DMG)"></a>
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><b>Download SnapA 2.0 for Mac (DMG)</b></a>
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 Press **⇧⌘P**, choose an area, a window or the full screen and click the person icon to preview the camera. Drag to move, resize from the edge or click to change shape. The overlay follows the window. Screen recording continues if the camera disconnects.
 
-<img src="camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="audio.gif" width="49%" alt="SnapA · Audio / Звук">
+<img src="media/en-camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="media/en-audio.gif" width="49%" alt="SnapA · Audio / Звук">
 
 Switch between microphone, Mac audio and silence while recording. Automatic mode prefers a supported external mic. Choose a three-second countdown, cursor visibility and an MP4 destination. Stop with the red button.
 
@@ -23,11 +23,17 @@ Switch between microphone, Mac audio and silence while recording. Automatic mode
 
 [Recording guide](https://snapa.pro/screen-recorder-mac/)
 
+<details><summary>Capture panel</summary>
+
+![SnapA capture panel](media/en-studio.webp)
+
+</details>
+
 ## From screen to message
 
 Press <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd>, drag over the part you want and draw directly on the selection. Copy the result and press <kbd>⌘</kbd> <kbd>V</kbd> in your chat.
 
-![The SnapA editor with numbered steps, a highlighted sentence and an arrow pointing at a chart](images/editor.png)
+![The SnapA editor with numbered steps, a highlighted sentence and an arrow pointing at a chart](media/en-annotate.gif)
 
 **Capture more.** Pick a window, hold <kbd>⌥</kbd> for the whole app or scroll to capture a long page. Hide desktop icons or set a 3 or 10 second timer.
 
@@ -37,7 +43,7 @@ Press <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd>, drag over the part you want an
 
 <table>
 <tr>
-<td width="46%"><img src="images/history.png" alt="Clipboard search, filters, favorites and previews"></td>
+<td width="46%"><img src="media/en-find.gif" alt="Clipboard search, filters, favorites and previews"></td>
 <td width="54%" valign="middle">
 <p><kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>V</kbd> &nbsp; <b>Open history</b></p>
 <p>Find a copied link, a paragraph or a screenshot. Search by app or by text recognized on your Mac.</p>
@@ -52,10 +58,7 @@ Press <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd>, drag over the part you want an
 
 SnapA can cover email addresses, phone numbers, card numbers, IP addresses and API keys. Review the result before you send it.
 
-<table>
-<tr><th width="50%">Original</th><th width="50%">After redaction</th></tr>
-<tr><td><img src="images/redact-before.png" alt="Contact card before redaction"></td><td><img src="images/redact-after.png" alt="Contact card with email and phone covered"></td></tr>
-</table>
+![SnapA covers the email and phone on a sample contact card](media/en-redact.gif)
 
 <details>
 <summary><b>Privacy, permissions and shortcuts</b></summary>
@@ -64,7 +67,7 @@ Saved history is encrypted on your Mac. You can pause recording or exclude apps.
 
 Screen Recording enables screenshots. Accessibility is optional for automatic paste. Change the shortcuts in Settings.
 
- <img src="images/settings-privacy.png" width="49%" alt="Privacy settings">
+ <img src="media/en-privacy.webp" width="49%" alt="Privacy settings">
 
 </details>
 
@@ -106,13 +109,23 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 
 Нажмите **⇧⌘P**, выберите область, окно или весь экран. Значок человека включает предпросмотр. Перетащите камеру, потяните за край или щёлкните для смены формы. Камера следует за окном. При отключении камеры запись экрана продолжится.
 
-<img src="camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="audio.gif" width="49%" alt="SnapA · Audio / Звук">
+<img src="media/ru-camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="media/ru-audio.gif" width="49%" alt="SnapA · Audio / Звук">
 
 Переключайте микрофон, звук Mac и тишину во время записи. В авторежиме приоритет у совместимого внешнего микрофона. Настройте отсчёт, курсор и папку для MP4. Красная кнопка останавливает запись.
 
 **⇧⌘A** область · **⇧⌘E** окно · **⇧⌘X** весь экран · **⇧⌘P** панель · **⇧⌘V** история · **⇧⌘T** текст и QR · **⇧⌘R** повтор области. Можно включить профиль ⇧⌘3/4/5, вернуть свои сочетания или исключить приложения.
 
 [Как записать видео](https://snapa.pro/ru/screen-recorder-mac/)
+
+<details><summary>Панель съёмки, редактор и история</summary>
+
+![Панель съёмки SnapA](media/ru-studio.webp)
+
+![Номера шагов и стрелки в редакторе](media/ru-annotate.gif)
+
+<img src="media/ru-find.gif" width="42%" alt="Поиск по тексту на снимке"> <img src="media/ru-redact.gif" width="53%" alt="Скрытие личных данных">
+
+</details>
 
 | Действие | Как сделать |
 | --- | --- |
