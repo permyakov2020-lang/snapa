@@ -25,25 +25,38 @@ img{max-width:100%;display:block;border-radius:16px}header{text-align:center;pad
 section{padding:36px 0;border-top:1px solid #dbe2ef}h1,h2{font-size:clamp(26px,4vw,40px);line-height:1.13;color:#0b1b42;letter-spacing:-.035em;margin:0 0 18px}p,li{max-width:78ch}header p{margin:14px auto 0}
 .grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%}kbd{background:#e5ecff;padding:3px 8px;border-radius:6px;white-space:nowrap}footer{flex-wrap:wrap;font-size:14px}
 @media(max-width:680px){.grid{grid-template-columns:1fr;gap:20px}nav{gap:10px;font-size:14px}section{padding:26px 0}body{font-size:16px}nav strong{font-size:18px}}
+
+.hero{display:grid;grid-template-columns:40% 56%;gap:4%;align-items:center;text-align:left;padding:32px 0 42px}.hero h1{font-size:clamp(34px,4vw,55px);letter-spacing:-.05em;line-height:1.04}.hero p{margin:18px 0;font-size:17px}.hero small{display:block;font-size:13px;margin-top:12px}.hero .btn{font-size:16px}.eyebrow{display:block;color:#264fd0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-bottom:12px}figure{margin:0}figure img,canvas{width:100%;height:auto;border-radius:20px;box-shadow:0 12px 30px #202f7017}canvas{display:block}button{background:white;color:#2349b9;border:1px solid #c5d1f6;border-radius:20px;padding:8px 14px;font:600 14px system-ui;cursor:pointer}button:hover{background:#e8efff}.compare{background:#eaf0ff;padding:28px 30px;border:0;border-radius:22px;margin-bottom:36px}.compare h2{font-size:clamp(23px,3vw,31px)}.compare ul{display:grid;grid-template-columns:1fr 1fr;gap:16px 38px;padding:0 0 0 20px;margin:0}.compare li::marker{color:#2357dc}.compare b{color:#112864}.grid figure{max-width:440px;margin:auto}.grid p:last-child{margin-bottom:0}section.grid{padding:48px 0}.grid h2{font-size:clamp(27px,3.3vw,39px)}[hidden]{display:none!important}
+@media(max-width:820px){.hero,.compare ul{grid-template-columns:1fr;gap:16px}.hero{padding:12px 0 32px}.hero h1{font-size:clamp(35px,6vw,46px)}.hero p{margin:12px 0}.compare{padding:24px 20px}section.grid{padding:30px 0}.reverse figure{order:2}nav{flex-wrap:wrap}nav strong{font-size:0}button{font-size:13px;padding:7px 10px}}
 </style>
 <script>if(location.hash==='#ru')location.replace('/ru/')</script>
 <div id="en">
-<nav><strong><img width="40" src="/images/icon.png" alt="">SnapA</strong><a href="#install">Install</a><a href="/ru/" hreflang="ru" aria-label="Russian">RU</a></nav>
-<img src="/snapa-cover.png" alt="SnapA — Capture. Mark up. Find it later. Screenshots and clipboard history in your Mac menu bar.">
-<header><a class="btn" href="https://github.com/permyakov2020-lang/snapa/releases/download/v1.9.4/SnapA-1.9.4.dmg">↓ Download for Mac</a>
-<p>v1.9.4 · macOS 14+ · Apple Silicon &amp; Intel · Free during beta</p></header>
-<section><h1>SnapA — Screenshot tool and clipboard manager for Mac</h1>
-<p>Capture a window, a selected area or a long scrolling page. Annotate the screenshot, then find it later by searching for words in the image. SnapA runs in your Mac menu bar.</p>
-<p>Press <kbd>⌘ ⇧ A</kbd> and drag to capture an area. Draw an arrow, highlight a sentence or number the steps. Copy the result and paste it into your chat.</p>
-<img src="/images/editor.png" alt="SnapA editor with numbered steps, highlights and an arrow pointing at a chart"></section>
-<section class="grid"><div><h2>Find a screenshot by a word inside it</h2>
-<p>Press <kbd>⌘ ⇧ V</kbd> to search copied links, text and screenshots. SnapA recognizes text on your Mac. Press Space to preview a result or star it for later.</p>
-<p>Saved history is encrypted on your Mac. Passwords copied as plain text may appear in history. Pause recording or exclude apps when needed.</p></div>
-<img loading="lazy" src="/images/history.png" alt="Clipboard search, filters and favorites"></section>
-<section><h2>Check before sharing</h2><p>SnapA can hide email addresses, phone numbers, card numbers, IP addresses and API keys. Review the result before sending it.</p>
-<div class="grid"><img src="/images/redact-before.png" alt="Original contact card"><img src="/images/redact-after.png" alt="Contact card with email and phone covered"></div></section>
+<nav><strong><img width="40" src="/images/icon.png" alt="">SnapA</strong><button hidden id="motion" data-stop="Pause GIFs" data-play="Play GIFs"></button><a href="#install">Install</a><a href="/ru/" hreflang="ru" aria-label="Russian">RU</a></nav>
+<header class="hero"><div><span class="eyebrow">Screenshots + clipboard for Mac</span><h1>Capture it. Mark it up. Find it later.</h1>
+<p>Press <kbd>⌘ ⇧ A</kbd> and drag to select an area. Add arrows, highlight text and number the steps before you paste it into a chat.</p><a class="btn" href="https://github.com/permyakov2020-lang/snapa/releases/download/v1.9.4/SnapA-1.9.4.dmg">↓ Download for Mac</a><small>v1.9.4 · macOS 14+ · Apple Silicon &amp; Intel · Free during beta</small></div>
+<figure><img data-demo="annotate" src="/images/editor.png" alt="SnapA marks the trail name, highlights the time and points to the route button."></figure></header>
+<section class="compare"><h2>What SnapA adds to Mac screenshots</h2><ul><li><b>Scrolling capture.</b> Stitch a long page into one image.</li><li><b>Numbered steps.</b> Mark the clicks in order, right on the capture.</li><li><b>Text search.</b> Find a copied screenshot by a word inside it.</li><li><b>One-click redaction.</b> Cover detected emails and phone numbers.</li></ul></section>
+<section class="grid reverse"><figure><img data-demo="find" src="/images/history.png" alt="Searching for Summit brings up the saved trail screenshot."></figure><div><span class="eyebrow">Clipboard history</span><h2>Find a screenshot by a word inside it</h2><p>With text recognition enabled, press <kbd>⌘ ⇧ V</kbd> and type “Summit”. SnapA finds the copied trail screenshot. Press Space to preview it or star it for later.</p><p>Saved history is encrypted on your Mac. Passwords copied as plain text may appear in history. Pause recording or exclude apps when needed.</p></div></section>
+<section class="grid"><div><span class="eyebrow">Privacy</span><h2>Hide personal details before sharing</h2><p>Click the crossed-out eye to cover detected emails, phone numbers, card numbers, IP addresses and API keys. Check the result before you share.</p></div><figure><img data-demo="redact" src="/images/redact-after.png" alt="An email address and phone number are covered in one click."></figure></section>
 <section id="install"><h2>Install SnapA</h2>
 <ol><li>Open the downloaded DMG and drag SnapA to Applications.</li><li>Launch SnapA and allow Screen Recording for screenshots. Accessibility is optional for automatic paste.</li><li>Click the menu bar icon for history. Right-click for capture tools and settings.</li></ol>
 <p>This beta is signed by the author and has yet to be notarized by Apple. Only open it if you trust the source.</p></section>
 <footer><a href="https://github.com/permyakov2020-lang/snapa">GitHub</a><a href="https://github.com/permyakov2020-lang/snapa/releases/latest">Release notes</a><a href="#">↑ SnapA</a></footer></div>
+<script>
+const toggle=document.querySelector('#motion'), demos=[...document.querySelectorAll('figure img')];
+let moving=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+function update(){
+ toggle.textContent=moving?toggle.dataset.stop:toggle.dataset.play;
+ for(const img of demos){
+  const canvas=img.nextElementSibling;
+  if(!moving){canvas.width=img.naturalWidth;canvas.height=img.naturalHeight;canvas.getContext('2d').drawImage(img,0,0)}
+  canvas.hidden=moving;img.hidden=!moving;
+ }
+}
+fetch('/demos.json').then(r=>r.json()).then(async files=>{
+ const ready=await Promise.all(demos.map(async img=>{const gif=new Image();gif.src='data:image/gif;base64,'+files[img.dataset.demo].join('');await gif.decode();return gif}));
+ demos.forEach((img,i)=>{img.src=ready[i].src;const c=document.createElement('canvas');c.hidden=true;c.setAttribute('role','img');c.setAttribute('aria-label',img.alt);img.after(c)});
+ await Promise.all(demos.map(img=>img.decode()));toggle.hidden=false;update();toggle.onclick=()=>{moving=!moving;update()};
+}).catch(()=>{toggle.hidden=true});
+</script>
 </html>
