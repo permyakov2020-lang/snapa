@@ -2,20 +2,24 @@ if(location.hash==='#ru' && document.documentElement.lang==='en')location.replac
 const range=document.querySelector('.swipe input')
 if(range)range.oninput=()=>range.parentElement.style.setProperty('--cut',range.value+'%')
 const players=document.querySelectorAll('.player'),media=matchMedia('(prefers-reduced-motion: reduce)')
-let playing=!media.matches
-const videos=[]
+let playing=!media.matches && !navigator.connection?.saveData
+const demos=[...document.querySelectorAll('img[data-demo]')].map(img=>({img,poster:img.getAttribute('src'),gif:'/'+img.dataset.demo+(['camera','audio'].includes(img.dataset.demo)?'.webp':'.gif'),visible:false}))
 function renderMotion(){
  document.body.classList.toggle('paused',!playing)
  players.forEach(b=>{b.hidden=false;b.textContent=playing?b.dataset.stop:b.dataset.start})
- for(const {img,url,poster} of videos)img.src=playing?url:poster
+ for(const {img,poster,gif,visible} of demos){
+  const next=playing && visible && !document.hidden ? gif : (visible && !playing && img.dataset.still || poster)
+  if(img.getAttribute('src')!==next)img.setAttribute('src',next)
+ }
 }
 players.forEach(b=>b.onclick=()=>{playing=!playing;renderMotion()})
 media.onchange=()=>{playing=!media.matches;renderMotion()}
+document.addEventListener('visibilitychange',renderMotion)
+if('IntersectionObserver' in window){
+ const watch=new IntersectionObserver(entries=>{
+  for(const entry of entries)demos.find(d=>d.img===entry.target).visible=entry.isIntersecting
+  renderMotion()
+ },{threshold:0.08})
+ demos.forEach(d=>watch.observe(d.img))
+}else demos.forEach(d=>d.visible=true)
 renderMotion()
-const figures=[...document.querySelectorAll('[data-demo]')]
-if(figures.length)fetch('/demos.json').then(r=>r.json()).then(files=>Promise.all(figures.map(async img=>{
- const url='data:image/gif;base64,'+files[img.dataset.demo].join('')
- const gif=new Image();gif.src=url;await gif.decode()
- videos.push({img,url,poster:img.src})
-}))).then(renderMotion).catch(()=>{})
-

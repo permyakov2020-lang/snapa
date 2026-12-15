@@ -1,6 +1,6 @@
-<p align="center">
-  <img src="snapa-cover.png" width="100%" alt="SnapA for Mac — annotated screenshot and searchable clipboard history">
-</p>
+# SnapA 2.0 for Mac
+
+[SnapA](https://snapa.pro/) records screen walkthroughs with a camera overlay, captures scrolling screenshots and finds text in clipboard images.
 
 <p align="center">
   <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><img src="snapa-download.png" width="244" alt="Download SnapA 2.0 for Mac (DMG)"></a>
@@ -10,6 +10,18 @@
   <b>macOS 14+</b> &nbsp; · &nbsp; Apple Silicon &amp; Intel &nbsp; · &nbsp; Free during beta<br>
   <a href="#install">Installation</a> &nbsp; / &nbsp; <a href="https://github.com/permyakov2020-lang/snapa/releases/latest">Release notes</a> &nbsp; / &nbsp; <a href="#по-русски">По-русски</a>
 </p>
+
+## Screen recording with camera and audio · macOS 15+
+
+Press **⇧⌘P**, choose an area, a window or the full screen and click the person icon to preview the camera. Drag to move, resize from the edge or click to change shape. The overlay follows the window. Screen recording continues if the camera disconnects.
+
+<img src="camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="audio.gif" width="49%" alt="SnapA · Audio / Звук">
+
+Switch between microphone, Mac audio and silence while recording. Automatic mode prefers a supported external mic. Choose a three-second countdown, cursor visibility and an MP4 destination. Stop with the red button.
+
+**⇧⌘A** area · **⇧⌘E** window · **⇧⌘X** full screen · **⇧⌘P** panel · **⇧⌘V** history · **⇧⌘T** text and QR · **⇧⌘R** repeat area. Switch to ⇧⌘3/4/5, restore previous keys or exclude individual apps.
+
+[Recording guide](https://snapa.pro/screen-recorder-mac/)
 
 ## From screen to message
 
@@ -84,9 +96,23 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 
 ## По-русски
 
+[SnapA для Mac](https://snapa.pro/ru/) записывает экран с камерой, делает скриншоты с прокруткой и ищет текст на снимках в истории буфера.
+
 **SnapA** живёт в строке меню Mac. Левый клик открывает историю буфера обмена, правый — инструменты съёмки и настройки.
 
 **[Скачать SnapA для Mac](https://github.com/permyakov2020-lang/snapa/releases/latest)** · macOS 14 и новее · Apple Silicon и Intel · бесплатно на время беты
+
+## Запись экрана с камерой и звуком · macOS 15+
+
+Нажмите **⇧⌘P**, выберите область, окно или весь экран. Значок человека включает предпросмотр. Перетащите камеру, потяните за край или щёлкните для смены формы. Камера следует за окном. При отключении камеры запись экрана продолжится.
+
+<img src="camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="audio.gif" width="49%" alt="SnapA · Audio / Звук">
+
+Переключайте микрофон, звук Mac и тишину во время записи. В авторежиме приоритет у совместимого внешнего микрофона. Настройте отсчёт, курсор и папку для MP4. Красная кнопка останавливает запись.
+
+**⇧⌘A** область · **⇧⌘E** окно · **⇧⌘X** весь экран · **⇧⌘P** панель · **⇧⌘V** история · **⇧⌘T** текст и QR · **⇧⌘R** повтор области. Можно включить профиль ⇧⌘3/4/5, вернуть свои сочетания или исключить приложения.
+
+[Как записать видео](https://snapa.pro/ru/screen-recorder-mac/)
 
 | Действие | Как сделать |
 | --- | --- |
