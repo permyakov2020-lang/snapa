@@ -3,7 +3,7 @@
 [SnapA](https://snapa.pro/) records screen walkthroughs with a camera overlay, captures scrolling screenshots and finds text in clipboard images.
 
 <p align="center">
-  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><b>Download SnapA 2.0 for Mac (DMG)</b></a>
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><img src="media/download-en.png" width="400" alt="Download SnapA 2.0 for Mac (DMG)"></a>
 </p>
 
 <p align="center">
@@ -15,9 +15,17 @@
 
 Press **⇧⌘P**, choose an area, a window or the full screen and click the person icon to preview the camera. Drag to move, resize from the edge or click to change shape. The overlay follows the window. Screen recording continues if the camera disconnects.
 
-<img src="media/en-camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="media/en-audio.gif" width="49%" alt="SnapA · Audio / Звук">
+<p align="center">
+  <img src="media/en-camera.gif" alt="Move, resize or hide the camera overlay"><br>
+  <em>Move, resize or hide the camera overlay</em>
+</p>
 
 Switch between microphone, Mac audio and silence while recording. Automatic mode prefers a supported external mic. Choose a three-second countdown, cursor visibility and an MP4 destination. Stop with the red button.
+
+<p align="center">
+  <img src="media/en-audio.gif" alt="Switch between microphone, Mac audio and silence"><br>
+  <em>Switch between microphone, Mac audio and silence</em>
+</p>
 
 **⇧⌘A** area · **⇧⌘E** window · **⇧⌘X** full screen · **⇧⌘P** panel · **⇧⌘V** history · **⇧⌘T** text and QR · **⇧⌘R** repeat area. Switch to ⇧⌘3/4/5, restore previous keys or exclude individual apps.
 
@@ -41,18 +49,17 @@ Press <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd>, drag over the part you want an
 
 ## Find a screenshot by a word inside it
 
-<table>
-<tr>
-<td width="46%"><img src="media/en-find.gif" alt="Clipboard search, filters, favorites and previews"></td>
-<td width="54%" valign="middle">
+<p align="center">
+  <img src="media/en-find.gif" alt="Search for text inside a screenshot"><br>
+  <em>Search for text inside a screenshot</em>
+</p>
+
 <p><kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>V</kbd> &nbsp; <b>Open history</b></p>
 <p>Find a copied link, a paragraph or a screenshot. Search by app or by text recognized on your Mac.</p>
 <p><kbd>Space</kbd> &nbsp; Preview a screenshot</p>
 <p><kbd>⌘</kbd> <kbd>1–9</kbd> &nbsp; Choose a recent item</p>
 <p><b>★</b> &nbsp; Keep a favorite</p>
-</td>
-</tr>
-</table>
+
 
 ## Check before sharing
 
@@ -73,7 +80,7 @@ Screen Recording enables screenshots. Accessibility is optional for automatic pa
 
 ## Install
 
-1. [Download the latest release](https://github.com/permyakov2020-lang/snapa/releases/latest) and open the DMG. Drag **SnapA** to **Applications**.
+1. [Download SnapA 2.0 for Mac](https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg) and open the DMG. Drag **SnapA** to **Applications**.
 2. Launch SnapA and allow **Screen Recording** when prompted.
 3. Click the menu bar icon for history. Right-click for capture tools and settings.
 
@@ -103,15 +110,27 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 
 **SnapA** живёт в строке меню Mac. Левый клик открывает историю буфера обмена, правый — инструменты съёмки и настройки.
 
-**[Скачать SnapA для Mac](https://github.com/permyakov2020-lang/snapa/releases/latest)** · macOS 14 и новее · Apple Silicon и Intel · бесплатно на время беты
+<p align="center">
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><img src="media/download-ru.png" width="400" alt="Скачать SnapA 2.0 для Mac (DMG)"></a>
+</p>
+
+<p align="center"><b>macOS 14+</b> · Apple Silicon и Intel · Бесплатно на время беты</p>
 
 ## Запись экрана с камерой и звуком · macOS 15+
 
 Нажмите **⇧⌘P**, выберите область, окно или весь экран. Значок человека включает предпросмотр. Перетащите камеру, потяните за край или щёлкните для смены формы. Камера следует за окном. При отключении камеры запись экрана продолжится.
 
-<img src="media/ru-camera.gif" width="49%" alt="SnapA · Camera / Камера"> <img src="media/ru-audio.gif" width="49%" alt="SnapA · Audio / Звук">
+<p align="center">
+  <img src="media/ru-camera.gif" alt="Перемещение камеры, изменение размера и отключение"><br>
+  <em>Перемещение камеры, изменение размера и отключение</em>
+</p>
 
 Переключайте микрофон, звук Mac и тишину во время записи. В авторежиме приоритет у совместимого внешнего микрофона. Настройте отсчёт, курсор и папку для MP4. Красная кнопка останавливает запись.
+
+<p align="center">
+  <img src="media/ru-audio.gif" alt="Переключение между микрофоном, звуком Mac и тишиной"><br>
+  <em>Переключение между микрофоном, звуком Mac и тишиной</em>
+</p>
 
 **⇧⌘A** область · **⇧⌘E** окно · **⇧⌘X** весь экран · **⇧⌘P** панель · **⇧⌘V** история · **⇧⌘T** текст и QR · **⇧⌘R** повтор области. Можно включить профиль ⇧⌘3/4/5, вернуть свои сочетания или исключить приложения.
 
@@ -123,7 +142,15 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 
 ![Номера шагов и стрелки в редакторе](media/ru-annotate.gif)
 
-<img src="media/ru-find.gif" width="42%" alt="Поиск по тексту на снимке"> <img src="media/ru-redact.gif" width="53%" alt="Скрытие личных данных">
+<p align="center">
+  <img src="media/ru-find.gif" alt="Поиск текста на снимке"><br>
+  <em>Поиск текста на снимке</em>
+</p>
+
+<p align="center">
+  <img src="media/ru-redact.gif" alt="Скрытие личных данных"><br>
+  <em>Скрытие личных данных</em>
+</p>
 
 </details>
 
@@ -137,7 +164,7 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 <details>
 <summary><b>Установка и разрешения</b></summary>
 
-Откройте DMG, перетащите SnapA в «Программы» и запустите. Бета подписана автором, но пока не прошла проверку Apple. Если macOS не может проверить разработчика, выберите «Системные настройки → Конфиденциальность и безопасность → Всё равно открыть» только при доверии к источнику.
+[Скачайте DMG](https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg), откройте его, перетащите SnapA в «Программы» и запустите. Бета подписана автором, но пока не прошла проверку Apple. Если macOS не может проверить разработчика, выберите «Системные настройки → Конфиденциальность и безопасность → Всё равно открыть» только при доверии к источнику.
 
 Для снимков разрешите запись экрана. Универсальный доступ нужен только для автоматической вставки. История хранится на Mac в зашифрованном виде. Если пароль скопирован как обычный текст, он может попасть в историю. Для таких случаев можно приостановить запись.
 
