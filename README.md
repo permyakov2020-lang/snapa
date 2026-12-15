@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v1.9.22/SnapA-1.9.22.dmg"><img src="snapa-download.png" width="244" alt="Download SnapA 1.9.22 for Mac (DMG)"></a>
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><img src="snapa-download.png" width="244" alt="Download SnapA 2.0 for Mac (DMG)"></a>
 </p>
 
 <p align="center">
@@ -66,7 +66,9 @@ Screen Recording enables screenshots. Accessibility is optional for automatic pa
 > This beta is signed by the author and has yet to be notarized by Apple. If macOS cannot verify the developer, use **System Settings → Privacy & Security → Open Anyway** only if you trust the download.
 
 <details>
-<summary><b>What's new in 1.9.22</b></summary>
+<summary><b>What's new in 2.0</b></summary>
+
+On first launch, SnapA now enables automatic downloads of signed updates. Updates install when you quit SnapA. You can turn this off in Settings → About SnapA. Existing preferences are preserved.
 
 Record an area, a window or the full screen as an MP4 on macOS 15 or later. Choose the destination, cursor visibility and an optional three-second countdown. Stop with the red button.
 
@@ -103,7 +105,9 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 </details>
 
 <details>
-<summary><b>Что нового в 1.9.22</b></summary>
+<summary><b>Что нового в 2.0</b></summary>
+
+При первом запуске SnapA автоматически включает загрузку подписанных обновлений. Они устанавливаются при выходе из SnapA. Отключить эту функцию можно в «Настройки → О SnapA». Прежние настройки сохраняются.
 
 На macOS 15 и новее можно записать область, окно или весь экран в MP4. Выберите папку, отображение курсора и обратный отсчёт на три секунды. Для остановки нажмите красную кнопку.
 
