@@ -16,16 +16,10 @@
 Press **⇧⌘P**, choose an area, a window or the full screen and click the person icon to preview the camera. Drag to move, resize from the edge or click to change shape. The overlay follows the window. Screen recording continues if the camera disconnects.
 
 <p align="center">
-  <img src="media/en-camera.gif" alt="Move, resize or hide the camera overlay"><br>
-  <em>Move, resize or hide the camera overlay</em>
+  <img src="media/en-record-hd.webp" width="656" alt="Move, resize and toggle the camera, then switch audio sources">
 </p>
 
-Switch between microphone, Mac audio and silence while recording. Automatic mode prefers a supported external mic. Choose a three-second countdown, cursor visibility and an MP4 destination. Stop with the red button.
-
-<p align="center">
-  <img src="media/en-audio.gif" alt="Switch between microphone, Mac audio and silence"><br>
-  <em>Switch between microphone, Mac audio and silence</em>
-</p>
+Click the audio icon to mute or unmute. Right-click it to select your microphone or Mac audio. Automatic mode prefers a supported external mic. Choose a three-second countdown, cursor visibility and an MP4 destination. Stop with the red button.
 
 **⇧⌘A** area · **⇧⌘E** window · **⇧⌘X** full screen · **⇧⌘P** panel · **⇧⌘V** history · **⇧⌘T** text and QR · **⇧⌘R** repeat area. Switch to ⇧⌘3/4/5, restore previous keys or exclude individual apps.
 
@@ -41,7 +35,7 @@ Switch between microphone, Mac audio and silence while recording. Automatic mode
 
 Press <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd>, drag over the part you want and draw directly on the selection. Copy the result and press <kbd>⌘</kbd> <kbd>V</kbd> in your chat.
 
-![The SnapA editor with numbered steps, a highlighted sentence and an arrow pointing at a chart](media/en-annotate.gif)
+<p align="center"><img src="media/en-annotate-hd.webp" width="660" alt="The SnapA editor with numbered steps, a highlighted sentence and an arrow pointing at a chart"></p>
 
 **Capture more.** Pick a window, hold <kbd>⌥</kbd> for the whole app or scroll to capture a long page. Hide desktop icons or set a 3 or 10 second timer.
 
@@ -50,7 +44,7 @@ Press <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd>, drag over the part you want an
 ## Find a screenshot by a word inside it
 
 <p align="center">
-  <img src="media/en-find.gif" alt="Search for text inside a screenshot"><br>
+  <img src="media/en-find-hd.webp" width="416" alt="Search for text inside a screenshot"><br>
   <em>Search for text inside a screenshot</em>
 </p>
 
@@ -65,7 +59,7 @@ Press <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd>, drag over the part you want an
 
 SnapA can cover email addresses, phone numbers, card numbers, IP addresses and API keys. Review the result before you send it.
 
-![SnapA covers the email and phone on a sample contact card](media/en-redact.gif)
+<p align="center"><img src="media/en-redact-hd.webp" width="660" alt="SnapA covers the email and phone on a sample contact card"></p>
 
 <details>
 <summary><b>Privacy, permissions and shortcuts</b></summary>
@@ -121,16 +115,10 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 Нажмите **⇧⌘P**, выберите область, окно или весь экран. Значок человека включает предпросмотр. Перетащите камеру, потяните за край или щёлкните для смены формы. Камера следует за окном. При отключении камеры запись экрана продолжится.
 
 <p align="center">
-  <img src="media/ru-camera.gif" alt="Перемещение камеры, изменение размера и отключение"><br>
-  <em>Перемещение камеры, изменение размера и отключение</em>
+  <img src="media/ru-record-hd.webp" width="656" alt="Перемещение камеры, смена формы и размера, переключение звука">
 </p>
 
-Переключайте микрофон, звук Mac и тишину во время записи. В авторежиме приоритет у совместимого внешнего микрофона. Настройте отсчёт, курсор и папку для MP4. Красная кнопка останавливает запись.
-
-<p align="center">
-  <img src="media/ru-audio.gif" alt="Переключение между микрофоном, звуком Mac и тишиной"><br>
-  <em>Переключение между микрофоном, звуком Mac и тишиной</em>
-</p>
+Щёлкните по значку звука, чтобы выключить или включить его. Правый клик открывает выбор микрофона или звука Mac. В авторежиме приоритет у совместимого внешнего микрофона. Настройте отсчёт, курсор и папку для MP4. Красная кнопка останавливает запись.
 
 **⇧⌘A** область · **⇧⌘E** окно · **⇧⌘X** весь экран · **⇧⌘P** панель · **⇧⌘V** история · **⇧⌘T** текст и QR · **⇧⌘R** повтор области. Можно включить профиль ⇧⌘3/4/5, вернуть свои сочетания или исключить приложения.
 
@@ -140,15 +128,15 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 
 ![Панель съёмки SnapA](media/ru-studio.webp)
 
-![Номера шагов и стрелки в редакторе](media/ru-annotate.gif)
+<p align="center"><img src="media/ru-annotate-hd.webp" width="660" alt="Номера шагов и стрелки в редакторе"></p>
 
 <p align="center">
-  <img src="media/ru-find.gif" alt="Поиск текста на снимке"><br>
+  <img src="media/ru-find-hd.webp" width="416" alt="Поиск текста на снимке"><br>
   <em>Поиск текста на снимке</em>
 </p>
 
 <p align="center">
-  <img src="media/ru-redact.gif" alt="Скрытие личных данных"><br>
+  <img src="media/ru-redact-hd.webp" width="656" alt="Скрытие личных данных"><br>
   <em>Скрытие личных данных</em>
 </p>
 
