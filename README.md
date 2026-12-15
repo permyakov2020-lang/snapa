@@ -10,15 +10,26 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/permyakov2020-lang/snapa/releases/latest"><b>⬇︎ Download for Mac</b></a>
-  &nbsp;·&nbsp; macOS 14 or later &nbsp;·&nbsp; Apple Silicon and Intel &nbsp;·&nbsp; Free during beta
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/latest"><img alt="Download SnapA for Mac" src="https://img.shields.io/badge/Download_for_Mac-2563EB?style=for-the-badge&amp;logo=apple&amp;logoColor=white"></a>
+  <br>
+  macOS 14+ · Apple Silicon &amp; Intel · Free during beta
   <br><br>
-  English · <a href="#по-русски">По-русски</a>
+  <a href="#install">Install</a> · <a href="https://github.com/permyakov2020-lang/snapa/releases">Release notes</a> · <a href="#по-русски">По-русски</a>
+</p>
+
+<p align="center">
+  <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>A</kbd> Capture an area &nbsp; · &nbsp; <kbd>⌘</kbd> <kbd>⇧</kbd> <kbd>V</kbd> Clipboard history
 </p>
 
 <p align="center">
   <img src="images/editor.png" alt="SnapA editor: an area selected with a frame, numbered steps, a highlighter, an arrow, a note and a pixelated e-mail">
 </p>
+
+## New in 1.9.4
+
+| Open | Pin | Export |
+| --- | --- | --- |
+| Edit a PNG, JPEG, TIFF, HEIC or WebP from your Mac. | Right-click a pinned image to resize it, adjust opacity or close all pins. | Save at half resolution or choose 94%, 80% or 60% JPEG quality. |
 
 ## Why SnapA
 
@@ -80,7 +91,7 @@ One button finds e-mails, phone numbers, card numbers, IP addresses and API keys
 
 SnapA is signed by its author but not yet notarized by Apple. If macOS says it cannot check the developer, open **System Settings → Privacy & Security** and click **Open Anyway**. Do not turn off Mac security for it.
 
-**Updates arrive automatically** starting with version 1.9.3. Found a bug? Right click the icon → **Report a Problem…**
+Open **Settings → About SnapA** to check for updates, enable installation on quit or report a problem.
 
 <p>
   <img src="images/settings-shortcuts.png" width="49%" alt="Settings: six keyboard shortcuts">
@@ -96,6 +107,12 @@ Languages: English, Русский, Español, 中文.
 **SnapA** — снимки экрана и история буфера обмена в одной маленькой программе в строке меню Mac. Всё хранится только на вашем Mac.
 
 **[⬇︎ Скачать для Mac](https://github.com/permyakov2020-lang/snapa/releases/latest)** · macOS 14 и новее · Apple Silicon и Intel · бесплатно на время беты
+
+### Новое в 1.9.4
+
+- Открывайте в редакторе файлы PNG, JPEG, TIFF, HEIC и WebP с Mac.
+- Нажмите правой кнопкой на закреплённый снимок, чтобы изменить размер, настроить прозрачность или закрыть все снимки.
+- При сохранении можно уменьшить ширину и высоту вдвое и выбрать качество JPEG — 94%, 80% или 60%.
 
 **Снимки**
 - Область (⌘⇧A), окно целиком даже под другими окнами (с ⌥ — всё приложение), весь экран, повтор области
@@ -116,4 +133,4 @@ Languages: English, Русский, Español, 中文.
 
 **Установка.** Скачайте DMG, перетащите SnapA в «Программы», откройте и разрешите запись экрана. Программа подписана автором, но пока не прошла проверку Apple. Если macOS не может проверить разработчика, откройте «Системные настройки» → «Конфиденциальность и безопасность» → «Всё равно открыть». Защиту Mac не отключайте.
 
-**Обновления приходят сами**, начиная с версии 1.9.3. Нашли ошибку — правый клик по значку → «Сообщить о проблеме…». SnapA подготовит письмо и покажет его целиком перед отправкой. Снимки и буфер обмена в отчёт не попадают.
+В разделе **Настройки → О SnapA** можно проверить обновления, включить установку при выходе или сообщить о проблеме. Перед отправкой отчёта вы увидите письмо целиком.
