@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v1.9.4/SnapA-1.9.4.dmg"><img src="snapa-download.png" width="244" alt="Download SnapA 1.9.4 for Mac (DMG)"></a>
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v1.9.22/SnapA-1.9.22.dmg"><img src="snapa-download.png" width="244" alt="Download SnapA 1.9.22 for Mac (DMG)"></a>
 </p>
 
 <p align="center">
@@ -52,7 +52,7 @@ Saved history is encrypted on your Mac. You can pause recording or exclude apps.
 
 Screen Recording enables screenshots. Accessibility is optional for automatic paste. Change the shortcuts in Settings.
 
-<img src="images/settings-shortcuts.png" width="49%" alt="Keyboard shortcuts"> <img src="images/settings-privacy.png" width="49%" alt="Privacy settings">
+ <img src="images/settings-privacy.png" width="49%" alt="Privacy settings">
 
 </details>
 
@@ -66,9 +66,17 @@ Screen Recording enables screenshots. Accessibility is optional for automatic pa
 > This beta is signed by the author and has yet to be notarized by Apple. If macOS cannot verify the developer, use **System Settings → Privacy & Security → Open Anyway** only if you trust the download.
 
 <details>
-<summary><b>What's new in 1.9.4</b></summary>
+<summary><b>What's new in 1.9.22</b></summary>
 
-Capture an open SnapA menu, edit local images, resize pinned screenshots and choose JPEG quality. Check for updates, enable installation on quit or report a problem in **Settings → About SnapA**.
+Record an area, a window or the full screen as an MP4 on macOS 15 or later. Choose the destination, cursor visibility and an optional three-second countdown. Stop with the red button.
+
+Select a microphone, Mac audio or silence and switch during recording. Automatic microphone selection prioritizes supported external inputs.
+
+Preview your camera before recording. Drag to move, pull the edge to resize, or click to switch between a circle and a rounded square. The overlay follows the recorded window. If the camera drops out, screen recording continues.
+
+Seven customizable shortcuts include ⇧⌘X for the full screen and ⇧⌘P for the capture panel. Opt in to the macOS ⇧⌘3/4/5 profile, restore a previous profile or pause SnapA shortcuts in selected apps.
+
+Clearer clipboard history status, improved toolbar positioning near the notch and camera controls with tooltips. Screenshots and clipboard history remain available on macOS 14.
 
 </details>
 
@@ -95,9 +103,17 @@ Capture an open SnapA menu, edit local images, resize pinned screenshots and cho
 </details>
 
 <details>
-<summary><b>Что нового в 1.9.4</b></summary>
+<summary><b>Что нового в 1.9.22</b></summary>
 
-Открывайте файлы с Mac прямо в редакторе. Правым кликом по закреплённому снимку можно изменить размер и прозрачность. При сохранении можно уменьшить разрешение вдвое и выбрать качество JPEG. Проверка обновлений и отправка отчётов теперь в разделе «Настройки → О SnapA».
+На macOS 15 и новее можно записать область, окно или весь экран в MP4. Выберите папку, отображение курсора и обратный отсчёт на три секунды. Для остановки нажмите красную кнопку.
+
+Выбирайте микрофон, звук Mac или тишину прямо во время записи. В автоматическом режиме приоритет получают поддерживаемые внешние микрофоны.
+
+Настройте камеру до начала записи или во время неё. Тяните за центр для перемещения, за край для изменения размера. Щелчок переключает круг и скруглённый квадрат. Камера следует за окном. Если сигнал пропадёт, запись экрана продолжится.
+
+Семь настраиваемых сочетаний, включая ⇧⌘X для всего экрана и ⇧⌘P для панели. Можно выбрать профиль macOS ⇧⌘3/4/5, вернуться к прежним клавишам и сделать исключения для отдельных приложений.
+
+Обновлены подсказки, индикация паузы истории и расположение панели на экранах с вырезом. Снимки и история буфера по-прежнему доступны на macOS 14.
 
 </details>
 
