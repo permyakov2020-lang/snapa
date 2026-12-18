@@ -14,3 +14,17 @@
 .native-guide{width:auto;max-width:100%}.native-tile{width:100%;aspect-ratio:1.75;object-fit:contain;background:#25223a;border-radius:16px;margin-bottom:20px}
 .swipe .plain img{transform:none;object-fit:contain;background:#fff}.swipe>img{object-fit:contain}
 .soft .cards{clear:both}.article .movie+.movie{margin-top:42px}
+
+/* SnapA 2.1 Beta 2 */
+.hero .beta-link{display:inline-flex;align-items:center;margin-top:12px;min-height:38px;gap:7px;font-size:16px;font-weight:600}
+.preview21{margin:38px 0 0;padding:clamp(22px,4vw,48px);background:linear-gradient(112deg,#eef4ff,#f3f1ff);border:1px solid #dfe5fb;border-radius:26px;display:grid;grid-template-columns:1.04fr 1fr;gap:6%;align-items:center}
+.preview21 h2,.article .preview21 h2{margin:0;font-size:clamp(28px,3vw,39px);line-height:1.1}
+.preview21 .eyebrow{margin-bottom:12px;letter-spacing:.055em}
+.preview21 p{margin:14px 0 0}
+.preview21 .beta-actions{min-width:0;text-align:center}
+.preview21 img,.article .preview21 img{margin:0 auto 22px;width:100%;max-width:413px;border-radius:0;filter:drop-shadow(0 8px 9px #13214b22)}
+.preview21 .btn{font-size:16px;box-shadow:none;padding:13px 20px}
+.preview21 .fine{font-size:14px;line-height:1.45;color:#455172;margin:12px auto 0;max-width:440px}
+.preview21 .fine a{white-space:nowrap;font-weight:600}
+.article .preview21{grid-template-columns:1fr;gap:26px;margin:32px 0 0}
+@media(max-width:850px){.preview21{grid-template-columns:1fr;gap:24px;margin-top:24px}.preview21 .eyebrow{font-size:12px}.preview21 .btn{width:100%;max-width:355px;padding:13px 8px}.preview21 .fine a{white-space:normal}}
