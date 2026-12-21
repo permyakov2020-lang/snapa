@@ -1,14 +1,36 @@
 # SnapA 2.1 for Mac
 
-[SnapA 2.1](https://snapa.pro/) · Record your screen with a camera overlay, edit the video and share a copy. Take scrolling screenshots and find them later by the words inside.
+[По-русски](#по-русски) · [snapa.pro](https://snapa.pro/) · [Install](#install)
 
 <p align="center">
   <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg"><img src="media/download-en.svg" width="400" alt="Download SnapA 2.1 for Mac (DMG)"></a>
 </p>
 
+<p align="center"><img src="media/en-cut-near-motion.webp" width="660" alt="Split a video into three clips and move the moonlit scene to the beginning"></p>
+
+<details>
+<summary><b>Audio · Mix up to four audio tracks</b></summary>
+
+<p align="center"><img src="media/en-audio-near-motion.webp" width="660" alt="Four sound files added, trimmed and aligned below the video"></p>
+
+Click Add Audio or drag files from Finder. Drag the middle of a track to sync it, trim the ends and click to adjust volume or fades.
+
+</details>
+
+<details>
+<summary><b>Frame size · Make a vertical cut for Shorts</b></summary>
+
+<p align="center"><img src="media/en-format-near-motion.webp" width="660" alt="Switch from landscape to square and portrait, then fill a 9:16 frame"></p>
+
+Switch between original, 16:9, 9:16, 1:1 and 4:5. Choose Fill and drag to reframe. Click Preview to watch your edits before saving.
+
+</details>
+
+[SnapA 2.1](https://snapa.pro/) · Record your screen with a camera overlay, edit the video and share a copy. Take scrolling screenshots and find them later by the words inside.
+
 <p align="center">
   <b>macOS 14+</b> &nbsp; · &nbsp; Apple Silicon &amp; Intel &nbsp; · &nbsp; Free<br>
-  <a href="#install">Installation</a> &nbsp; / &nbsp; <a href="https://github.com/permyakov2020-lang/snapa/releases/latest">Release notes</a> &nbsp; / &nbsp; <a href="#по-русски">По-русски</a>
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/latest">Release notes</a>
 </p>
 
 ## New in SnapA 2.1
@@ -18,26 +40,6 @@ The editor opens when you stop. To edit an existing MP4 or MOV, right-click Snap
 **Put the best take first**
 
 Click the time ruler and choose Split. Drag a clip to move it. Click it to change speed, mute it or save it separately.
-
-<p align="center"><img src="media/en-cut-21-motion.webp" width="780" alt="Split a video into three clips and move the moonlit scene to the beginning"></p>
-
-<details>
-<summary><b>Audio · Mix up to four audio tracks</b></summary>
-
-Click Add Audio or drag files from Finder. Drag the middle of a track to sync it, trim the ends and click to adjust volume or fades.
-
-<p align="center"><img src="media/en-audio-21-motion.webp" width="780" alt="Four sound files added, trimmed and aligned below the video"></p>
-
-</details>
-
-<details>
-<summary><b>Frame size · Make a vertical cut for Shorts</b></summary>
-
-Switch between original, 16:9, 9:16, 1:1 and 4:5. Choose Fill and drag to reframe. Click Preview to watch your edits before saving.
-
-<p align="center"><img src="media/en-format-21-motion.webp" width="780" alt="Switch from landscape to square and portrait, then fill a 9:16 frame"></p>
-
-</details>
 
 - **Video and photos.** Drag media to the timeline to append it, or onto the picture for a logo or picture-in-picture.
 - **Private details.** Select a time range and cover the sensitive area with a fixed mask. Check the entire range if the subject moves.
@@ -53,7 +55,7 @@ Draw on screen, highlight clicks and follow your teleprompter while recording.
 Press **⇧⌘P**, choose an area, a window or the full screen and click the person icon to preview the camera. Drag to move, resize from the edge or click to change shape. The overlay follows the window. Screen recording continues if the camera disconnects.
 
 <p align="center">
-  <img src="media/en-record-hd.webp" width="656" alt="Move, resize and toggle the camera, then switch audio sources">
+  <img src="media/en-record-compact.webp" width="656" alt="Move, resize and toggle the camera, then switch audio sources">
 </p>
 
 Click the audio icon to mute or unmute. Right-click it to select your microphone or Mac audio. Automatic mode prefers a supported external mic. Choose a three-second countdown, cursor visibility and an MP4 destination. Stop with the red button.
@@ -131,13 +133,35 @@ Video history stores a reference to the original file. Removing the entry leaves
 
 ## По-русски
 
-[SnapA 2.1](https://snapa.pro/ru/) · Запишите экран с камерой, смонтируйте ролик и отправьте копию. Делайте скриншоты с прокруткой и ищите их по тексту внутри.
-
-**SnapA** живёт в строке меню Mac. Левый клик открывает историю буфера обмена, правый — инструменты съёмки и настройки.
+[snapa.pro](https://snapa.pro/ru/) · [Установка](https://snapa.pro/ru/#install)
 
 <p align="center">
   <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg"><img src="media/download-ru.svg" width="400" alt="Скачать SnapA 2.1 для Mac (DMG)"></a>
 </p>
+
+<p align="center"><img src="media/ru-cut-near-motion.webp" width="660" alt="Разрезание на три фрагмента и перенос ночной сцены в начало"></p>
+
+<details>
+<summary><b>Звук · Сведите до четырёх аудиодорожек</b></summary>
+
+<p align="center"><img src="media/ru-audio-near-motion.webp" width="660" alt="Четыре звуковые дорожки под видео с разным временем начала и конца"></p>
+
+Нажмите «Добавить звук» или перетащите файлы из Finder. Сдвигайте дорожку за середину, обрезайте за края. Нажмите на дорожку, чтобы настроить громкость и плавное затухание.
+
+</details>
+
+<details>
+<summary><b>Формат · Подготовьте ролик для Shorts</b></summary>
+
+<p align="center"><img src="media/ru-format-near-motion.webp" width="660" alt="Смена горизонтального кадра на квадратный и вертикальный с заполнением 9:16"></p>
+
+Выберите исходный формат, 16:9, 9:16, 1:1 или 4:5. В режиме «Заполнить» сдвиньте кадр мышью. «Предпросмотр» покажет результат до сохранения.
+
+</details>
+
+[SnapA 2.1](https://snapa.pro/ru/) · Запишите экран с камерой, смонтируйте ролик и отправьте копию. Делайте скриншоты с прокруткой и ищите их по тексту внутри.
+
+**SnapA** живёт в строке меню Mac. Левый клик открывает историю буфера обмена, правый — инструменты съёмки и настройки.
 
 <p align="center"><b>macOS 14+</b> · Apple Silicon и Intel · Бесплатно</p>
 
@@ -148,26 +172,6 @@ Video history stores a reference to the original file. Removing the entry leaves
 **Начните с лучшего дубля**
 
 Щёлкните по шкале времени и нажмите «Разрезать». Перетащите фрагмент на новое место. Нажмите на него, чтобы изменить скорость, отключить звук или сохранить отдельно.
-
-<p align="center"><img src="media/ru-cut-21-motion.webp" width="780" alt="Разрезание на три фрагмента и перенос ночной сцены в начало"></p>
-
-<details>
-<summary><b>Звук · Сведите до четырёх аудиодорожек</b></summary>
-
-Нажмите «Добавить звук» или перетащите файлы из Finder. Сдвигайте дорожку за середину, обрезайте за края. Нажмите на дорожку, чтобы настроить громкость и плавное затухание.
-
-<p align="center"><img src="media/ru-audio-21-motion.webp" width="780" alt="Четыре звуковые дорожки под видео с разным временем начала и конца"></p>
-
-</details>
-
-<details>
-<summary><b>Формат · Подготовьте ролик для Shorts</b></summary>
-
-Выберите исходный формат, 16:9, 9:16, 1:1 или 4:5. В режиме «Заполнить» сдвиньте кадр мышью. «Предпросмотр» покажет результат до сохранения.
-
-<p align="center"><img src="media/ru-format-21-motion.webp" width="780" alt="Смена горизонтального кадра на квадратный и вертикальный с заполнением 9:16"></p>
-
-</details>
 
 - **Видео и фото.** Перетащите фото или видео на шкалу, чтобы добавить в конец, или прямо на кадр для логотипа и «картинки в картинке».
 - **Личные данные.** Выделите отрезок, нажмите «Скрыть данные» и обведите нужную область. Маска неподвижна. Если объект движется, проверьте весь отрезок.
@@ -183,7 +187,7 @@ Video history stores a reference to the original file. Removing the entry leaves
 Нажмите **⇧⌘P**, выберите область, окно или весь экран. Значок человека включает предпросмотр. Перетащите камеру, потяните за край или щёлкните для смены формы. Камера следует за окном. При отключении камеры запись экрана продолжится.
 
 <p align="center">
-  <img src="media/ru-record-hd.webp" width="656" alt="Перемещение камеры, смена формы и размера, переключение звука">
+  <img src="media/ru-record-compact.webp" width="656" alt="Перемещение камеры, смена формы и размера, переключение звука">
 </p>
 
 Щёлкните по значку звука, чтобы выключить или включить его. Правый клик открывает выбор микрофона или звука Mac. В авторежиме приоритет у совместимого внешнего микрофона. Настройте отсчёт, курсор и папку для MP4. Красная кнопка останавливает запись.
