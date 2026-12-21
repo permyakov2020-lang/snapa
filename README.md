@@ -1,6 +1,6 @@
 # SnapA 2.1 for Mac
 
-[SnapA](https://snapa.pro/) records screen walkthroughs with a camera overlay, captures scrolling screenshots and finds text in clipboard images.
+[SnapA 2.1](https://snapa.pro/) · Record your screen with a camera overlay, edit the video and share a copy. Take scrolling screenshots and find them later by the words inside.
 
 <p align="center">
   <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg"><img src="media/download-en.svg" width="400" alt="Download SnapA 2.1 for Mac (DMG)"></a>
@@ -11,13 +11,42 @@
   <a href="#install">Installation</a> &nbsp; / &nbsp; <a href="https://github.com/permyakov2020-lang/snapa/releases/latest">Release notes</a> &nbsp; / &nbsp; <a href="#по-русски">По-русски</a>
 </p>
 
-## Video editing and sharing
+## New in SnapA 2.1
 
-Edit immediately after recording. Combine videos and photos, rearrange clips, change speed, add up to four audio tracks and cover sensitive details. Drafts are saved on your Mac.
+The editor opens when you stop. To edit an existing MP4 or MOV, right-click SnapA in the menu bar and choose Video Editor…
 
-Record on macOS 15 or later with camera, microphone, teleprompter, drawing and click highlights. Drag recordings from clipboard history.
+**Put the best take first**
 
-Choose a frame size, preview your edits and use Share for AirDrop, Telegram, WeChat or Messages.
+Click the time ruler and choose Split. Drag a clip to move it. Click it to change speed, mute it or save it separately.
+
+<p align="center"><img src="media/en-cut-21-motion.webp" width="780" alt="Split a video into three clips and move the moonlit scene to the beginning"></p>
+
+<details>
+<summary><b>Audio · Mix up to four audio tracks</b></summary>
+
+Click Add Audio or drag files from Finder. Drag the middle of a track to sync it, trim the ends and click to adjust volume or fades.
+
+<p align="center"><img src="media/en-audio-21-motion.webp" width="780" alt="Four sound files added, trimmed and aligned below the video"></p>
+
+</details>
+
+<details>
+<summary><b>Frame size · Make a vertical cut for Shorts</b></summary>
+
+Switch between original, 16:9, 9:16, 1:1 and 4:5. Choose Fill and drag to reframe. Click Preview to watch your edits before saving.
+
+<p align="center"><img src="media/en-format-21-motion.webp" width="780" alt="Switch from landscape to square and portrait, then fill a 9:16 frame"></p>
+
+</details>
+
+- **Video and photos.** Drag media to the timeline to append it, or onto the picture for a logo or picture-in-picture.
+- **Private details.** Select a time range and cover the sensitive area with a fixed mask. Check the entire range if the subject moves.
+- **Local drafts.** Use Continue Editing in the SnapA menu to reopen a project. Keep the original media in place.
+- **Export a copy.** Save MP4, MOV, audio-only M4A or a silent GIF up to 30 seconds. Hover over Save a Copy for a size estimate. Use ⇧⌘S to pick a name and folder.
+- **Share a video.** Click Share next to Save a Copy for AirDrop, Messages, Telegram or WeChat. If SnapA copies the file, select a chat and press ⌘V. You choose the recipient.
+- **Video in clipboard history.** With video history enabled, press ⇧⌘V, choose Video and press Space to preview. Drag a recording or screenshot into Finder, a chat or a website that accepts files.
+
+Draw on screen, highlight clicks and follow your teleprompter while recording.
 
 ## Screen recording with camera and audio · macOS 15+
 
@@ -82,6 +111,8 @@ Screen Recording enables screenshots. Accessibility is optional for automatic pa
 
 ## Install
 
+Fresh installations enable automatic updates via Sparkle. To change this, open **Settings → About SnapA**. If you have a beta, install 2.1 manually once.
+
 1. [Download SnapA 2.1 for Mac](https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg) and open the DMG. Drag **SnapA** to **Applications**.
 2. Launch SnapA and allow **Screen Recording** when prompted.
 3. Click the menu bar icon for history. Right-click for capture tools and settings.
@@ -90,25 +121,17 @@ Screen Recording enables screenshots. Accessibility is optional for automatic pa
 > SnapA is signed by the author and has yet to be notarized by Apple. If macOS cannot verify the developer, use **System Settings → Privacy & Security → Open Anyway** only if you trust the download.
 
 <details>
-<summary><b>What's new in 2.1</b></summary>
+<summary><b>Recording recovery and file storage</b></summary>
 
-On first launch, SnapA now enables automatic downloads of signed updates. Updates install when you quit SnapA. You can turn this off in Settings → About SnapA. Existing preferences are preserved.
+SnapA can stop recording early when disk space or memory runs low. After an interruption, it may offer to recover a copy on the next launch. Check the ending and audio before sharing.
 
-Record an area, a window or the full screen as an MP4 on macOS 15 or later. Choose the destination, cursor visibility and an optional three-second countdown. Stop with the red button.
-
-Select a microphone, Mac audio or silence and switch during recording. Automatic microphone selection prioritizes supported external inputs.
-
-Preview your camera before recording. Drag to move, pull the edge to resize, or click to switch between a circle and a rounded square. The overlay follows the recorded window. If the camera drops out, screen recording continues.
-
-Seven customizable shortcuts include ⇧⌘X for the full screen and ⇧⌘P for the capture panel. Opt in to the macOS ⇧⌘3/4/5 profile, restore a previous profile or pause SnapA shortcuts in selected apps.
-
-Clearer clipboard history status, improved toolbar positioning near the notch and camera controls with tooltips. Screenshots and clipboard history remain available on macOS 14.
+Video history stores a reference to the original file. Removing the entry leaves the file on disk. Moving or deleting the file can break the preview.
 
 </details>
 
 ## По-русски
 
-[SnapA для Mac](https://snapa.pro/ru/) записывает экран с камерой, делает скриншоты с прокруткой и ищет текст на снимках в истории буфера.
+[SnapA 2.1](https://snapa.pro/ru/) · Запишите экран с камерой, смонтируйте ролик и отправьте копию. Делайте скриншоты с прокруткой и ищите их по тексту внутри.
 
 **SnapA** живёт в строке меню Mac. Левый клик открывает историю буфера обмена, правый — инструменты съёмки и настройки.
 
@@ -118,13 +141,42 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 
 <p align="center"><b>macOS 14+</b> · Apple Silicon и Intel · Бесплатно</p>
 
-## Монтаж и отправка видео
+## Новое в SnapA 2.1
 
-После записи сразу открывается видеоредактор. Объединяйте видео и фотографии, меняйте порядок и скорость фрагментов, добавляйте до четырёх звуковых дорожек и скрывайте личные данные. Черновики сохраняются на Mac.
+Редактор открывается после остановки записи. Чтобы смонтировать старый MP4 или MOV, нажмите правой кнопкой на значок SnapA в строке меню и выберите «Видеоредактор…».
 
-Для записи экрана на macOS 15 и новее доступны камера, микрофон, телесуфлёр, рисование и подсветка кликов. Записи можно перетаскивать из истории буфера обмена.
+**Начните с лучшего дубля**
 
-Выберите формат кадра, проверьте монтаж через «Предпросмотр» и нажмите «Поделиться» для AirDrop, Telegram, WeChat или «Сообщений».
+Щёлкните по шкале времени и нажмите «Разрезать». Перетащите фрагмент на новое место. Нажмите на него, чтобы изменить скорость, отключить звук или сохранить отдельно.
+
+<p align="center"><img src="media/ru-cut-21-motion.webp" width="780" alt="Разрезание на три фрагмента и перенос ночной сцены в начало"></p>
+
+<details>
+<summary><b>Звук · Сведите до четырёх аудиодорожек</b></summary>
+
+Нажмите «Добавить звук» или перетащите файлы из Finder. Сдвигайте дорожку за середину, обрезайте за края. Нажмите на дорожку, чтобы настроить громкость и плавное затухание.
+
+<p align="center"><img src="media/ru-audio-21-motion.webp" width="780" alt="Четыре звуковые дорожки под видео с разным временем начала и конца"></p>
+
+</details>
+
+<details>
+<summary><b>Формат · Подготовьте ролик для Shorts</b></summary>
+
+Выберите исходный формат, 16:9, 9:16, 1:1 или 4:5. В режиме «Заполнить» сдвиньте кадр мышью. «Предпросмотр» покажет результат до сохранения.
+
+<p align="center"><img src="media/ru-format-21-motion.webp" width="780" alt="Смена горизонтального кадра на квадратный и вертикальный с заполнением 9:16"></p>
+
+</details>
+
+- **Видео и фото.** Перетащите фото или видео на шкалу, чтобы добавить в конец, или прямо на кадр для логотипа и «картинки в картинке».
+- **Личные данные.** Выделите отрезок, нажмите «Скрыть данные» и обведите нужную область. Маска неподвижна. Если объект движется, проверьте весь отрезок.
+- **Черновики на Mac.** Откройте «Продолжить монтаж» в меню SnapA. Черновики сохраняются автоматически. Оставьте исходные файлы на своих местах.
+- **Экспорт копии.** Сохраните MP4, MOV, звук в M4A или GIF без звука до 30 секунд. Наведите мышь на «Сохранить копию» для оценки размера. Нажмите ⇧⌘S для выбора имени и папки.
+- **Отправка видео.** Нажмите «Поделиться» рядом с «Сохранить копию». Доступны AirDrop, «Сообщения», Telegram и WeChat. Если SnapA скопировала файл, выберите чат и нажмите ⌘V. Получателя выбираете вы.
+- **Видео в истории буфера.** Если история видео включена, нажмите ⇧⌘V, выберите «Видео» и нажмите пробел для просмотра. Перетащите запись или снимок в Finder, чат или на сайт с поддержкой загрузки файлов.
+
+Рисуйте поверх экрана, подсвечивайте щелчки мыши и читайте текст с телесуфлёра во время записи.
 
 ## Запись экрана с камерой и звуком · macOS 15+
 
@@ -168,6 +220,8 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 <details>
 <summary><b>Установка и разрешения</b></summary>
 
+При первой установке автоматические обновления через Sparkle включены. Изменить это можно в «Настройки → О SnapA». С бета-версии перейдите на 2.1 вручную.
+
 [Скачайте DMG](https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg), откройте его, перетащите SnapA в «Программы» и запустите. SnapA подписана автором, но пока не прошла проверку Apple. Если macOS не может проверить разработчика, выберите «Системные настройки → Конфиденциальность и безопасность → Всё равно открыть» только при доверии к источнику.
 
 Для снимков разрешите запись экрана. Универсальный доступ нужен только для автоматической вставки. История хранится на Mac в зашифрованном виде. Если пароль скопирован как обычный текст, он может попасть в историю. Для таких случаев можно приостановить запись.
@@ -175,19 +229,11 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 </details>
 
 <details>
-<summary><b>Что нового в 2.1</b></summary>
+<summary><b>Восстановление записей и хранение файлов</b></summary>
 
-При первом запуске SnapA автоматически включает загрузку подписанных обновлений. Они устанавливаются при выходе из SnapA. Отключить эту функцию можно в «Настройки → О SnapA». Прежние настройки сохраняются.
+Если заканчивается место на диске или не хватает оперативной памяти, SnapA может остановить запись раньше. После сбоя при следующем запуске может появиться предложение восстановить копию. Проверьте конец и звук перед отправкой.
 
-На macOS 15 и новее можно записать область, окно или весь экран в MP4. Выберите папку, отображение курсора и обратный отсчёт на три секунды. Для остановки нажмите красную кнопку.
-
-Выбирайте микрофон, звук Mac или тишину прямо во время записи. В автоматическом режиме приоритет получают поддерживаемые внешние микрофоны.
-
-Настройте камеру до начала записи или во время неё. Тяните за центр для перемещения, за край для изменения размера. Щелчок переключает круг и скруглённый квадрат. Камера следует за окном. Если сигнал пропадёт, запись экрана продолжится.
-
-Семь настраиваемых сочетаний, включая ⇧⌘X для всего экрана и ⇧⌘P для панели. Можно выбрать профиль macOS ⇧⌘3/4/5, вернуться к прежним клавишам и сделать исключения для отдельных приложений.
-
-Обновлены подсказки, индикация паузы истории и расположение панели на экранах с вырезом. Снимки и история буфера по-прежнему доступны на macOS 14.
+В истории хранится ссылка на файл. Если убрать запись из истории, видео останется на диске. Если переместить или удалить файл, предпросмотр может стать недоступен.
 
 </details>
 
