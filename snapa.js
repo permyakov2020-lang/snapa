@@ -8,7 +8,7 @@ function renderMotion(){
  document.body.classList.toggle('paused',!playing)
  players.forEach(b=>{b.hidden=false;b.textContent=playing?b.dataset.stop:b.dataset.start})
  for(const {img,poster,motionURL,visible} of demos){
-  const next=playing && visible && !document.hidden ? motionURL : poster
+  const next=playing && visible && !img.closest("[hidden]") && !document.hidden ? motionURL : poster
   if(img.getAttribute('src')!==next)img.setAttribute('src',next)
  }
 }
@@ -23,3 +23,21 @@ if('IntersectionObserver' in window){
  demos.forEach(d=>watch.observe(d.img))
 }else demos.forEach(d=>d.visible=true)
 renderMotion()
+
+for(const section of document.querySelectorAll('.reel')){
+ const options=section.querySelector('.reel-switch')
+ const buttons=[...options.querySelectorAll('button')]
+ const panels=[...section.querySelectorAll('.reel-pane')]
+ function showClip(index){
+  buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))
+  panels.forEach((panel,i)=>{
+   panel.hidden=i!==index
+   const demo=demos.find(d=>panel.contains(d.img))
+   if(demo) demo.visible=!panel.hidden && (!('IntersectionObserver' in window) || (panel.getBoundingClientRect().top<innerHeight && panel.getBoundingClientRect().bottom>0))
+  })
+  renderMotion()
+ }
+ buttons.forEach((b,i)=>b.addEventListener('click',()=>showClip(i)))
+ options.hidden=false
+ showClip(0)
+}
