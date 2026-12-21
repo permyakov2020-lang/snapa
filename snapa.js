@@ -3,15 +3,29 @@ const range=document.querySelector('.swipe input')
 if(range)range.oninput=()=>range.parentElement.style.setProperty('--cut',range.value+'%')
 const players=document.querySelectorAll('.player'),media=matchMedia('(prefers-reduced-motion: reduce)')
 let playing=!media.matches && !navigator.connection?.saveData
-const demos=[...document.querySelectorAll('img[data-demo]')].map(img=>({img,poster:img.getAttribute('src'),motionURL:img.getAttribute('src').replace(/\.webp$/, '-motion.webp'),visible:false}))
+const narrow=matchMedia('(max-width: 700px)')
+const motionFor=url=>url.replace(/\.webp$/, '-motion.webp')
+const demos=[...document.querySelectorAll('img[data-demo]')].map(img=>{
+ const source=img.closest('picture')?.querySelector('source')
+ return {img,source,poster:img.getAttribute('src'),near:source?.getAttribute('srcset'),visible:false}
+})
 function renderMotion(){
  document.body.classList.toggle('paused',!playing)
  players.forEach(b=>{b.hidden=false;b.textContent=playing?b.dataset.stop:b.dataset.start})
- for(const {img,poster,motionURL,visible} of demos){
-  const next=playing && visible && !img.closest("[hidden]") && !document.hidden ? motionURL : poster
+ for(const {img,poster,near,source,visible} of demos){
+  const small=source && narrow.matches
+  const active=playing && visible && !img.closest('[hidden]') && !document.hidden
+  const next=active && !small ? motionFor(poster) : poster
   if(img.getAttribute('src')!==next)img.setAttribute('src',next)
+  if(source){
+   const variant=active && small ? motionFor(near) : near
+   if(source.getAttribute('srcset')!==variant)source.setAttribute('srcset',variant)
+   const link=img.closest('a')
+   if(link)link.href=motionFor(small ? near : poster)
+  }
  }
 }
+narrow.addEventListener('change',renderMotion)
 players.forEach(b=>b.onclick=()=>{playing=!playing;renderMotion()})
 media.onchange=()=>{playing=!media.matches;renderMotion()}
 document.addEventListener('visibilitychange',renderMotion)
