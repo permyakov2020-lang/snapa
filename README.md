@@ -1,15 +1,23 @@
-# SnapA 2.0 for Mac
+# SnapA 2.1 for Mac
 
 [SnapA](https://snapa.pro/) records screen walkthroughs with a camera overlay, captures scrolling screenshots and finds text in clipboard images.
 
 <p align="center">
-  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><img src="media/download-en.png" width="400" alt="Download SnapA 2.0 for Mac (DMG)"></a>
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg"><img src="media/download-en.svg" width="400" alt="Download SnapA 2.1 for Mac (DMG)"></a>
 </p>
 
 <p align="center">
-  <b>macOS 14+</b> &nbsp; · &nbsp; Apple Silicon &amp; Intel &nbsp; · &nbsp; Free during beta<br>
+  <b>macOS 14+</b> &nbsp; · &nbsp; Apple Silicon &amp; Intel &nbsp; · &nbsp; Free<br>
   <a href="#install">Installation</a> &nbsp; / &nbsp; <a href="https://github.com/permyakov2020-lang/snapa/releases/latest">Release notes</a> &nbsp; / &nbsp; <a href="#по-русски">По-русски</a>
 </p>
+
+## Video editing and sharing
+
+Edit immediately after recording. Combine videos and photos, rearrange clips, change speed, add up to four audio tracks and cover sensitive details. Drafts are saved on your Mac.
+
+Record on macOS 15 or later with camera, microphone, teleprompter, drawing and click highlights. Drag recordings from clipboard history.
+
+Choose a frame size, preview your edits and use Share for AirDrop, Telegram, WeChat or Messages.
 
 ## Screen recording with camera and audio · macOS 15+
 
@@ -74,15 +82,15 @@ Screen Recording enables screenshots. Accessibility is optional for automatic pa
 
 ## Install
 
-1. [Download SnapA 2.0 for Mac](https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg) and open the DMG. Drag **SnapA** to **Applications**.
+1. [Download SnapA 2.1 for Mac](https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg) and open the DMG. Drag **SnapA** to **Applications**.
 2. Launch SnapA and allow **Screen Recording** when prompted.
 3. Click the menu bar icon for history. Right-click for capture tools and settings.
 
 > [!NOTE]
-> This beta is signed by the author and has yet to be notarized by Apple. If macOS cannot verify the developer, use **System Settings → Privacy & Security → Open Anyway** only if you trust the download.
+> SnapA is signed by the author and has yet to be notarized by Apple. If macOS cannot verify the developer, use **System Settings → Privacy & Security → Open Anyway** only if you trust the download.
 
 <details>
-<summary><b>What's new in 2.0</b></summary>
+<summary><b>What's new in 2.1</b></summary>
 
 On first launch, SnapA now enables automatic downloads of signed updates. Updates install when you quit SnapA. You can turn this off in Settings → About SnapA. Existing preferences are preserved.
 
@@ -105,10 +113,18 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 **SnapA** живёт в строке меню Mac. Левый клик открывает историю буфера обмена, правый — инструменты съёмки и настройки.
 
 <p align="center">
-  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg"><img src="media/download-ru.png" width="400" alt="Скачать SnapA 2.0 для Mac (DMG)"></a>
+  <a href="https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg"><img src="media/download-ru.svg" width="400" alt="Скачать SnapA 2.1 для Mac (DMG)"></a>
 </p>
 
-<p align="center"><b>macOS 14+</b> · Apple Silicon и Intel · Бесплатно на время беты</p>
+<p align="center"><b>macOS 14+</b> · Apple Silicon и Intel · Бесплатно</p>
+
+## Монтаж и отправка видео
+
+После записи сразу открывается видеоредактор. Объединяйте видео и фотографии, меняйте порядок и скорость фрагментов, добавляйте до четырёх звуковых дорожек и скрывайте личные данные. Черновики сохраняются на Mac.
+
+Для записи экрана на macOS 15 и новее доступны камера, микрофон, телесуфлёр, рисование и подсветка кликов. Записи можно перетаскивать из истории буфера обмена.
+
+Выберите формат кадра, проверьте монтаж через «Предпросмотр» и нажмите «Поделиться» для AirDrop, Telegram, WeChat или «Сообщений».
 
 ## Запись экрана с камерой и звуком · macOS 15+
 
@@ -152,14 +168,14 @@ Clearer clipboard history status, improved toolbar positioning near the notch an
 <details>
 <summary><b>Установка и разрешения</b></summary>
 
-[Скачайте DMG](https://github.com/permyakov2020-lang/snapa/releases/download/v2.0/SnapA-2.0.dmg), откройте его, перетащите SnapA в «Программы» и запустите. Бета подписана автором, но пока не прошла проверку Apple. Если macOS не может проверить разработчика, выберите «Системные настройки → Конфиденциальность и безопасность → Всё равно открыть» только при доверии к источнику.
+[Скачайте DMG](https://github.com/permyakov2020-lang/snapa/releases/download/v2.1/SnapA-2.1.dmg), откройте его, перетащите SnapA в «Программы» и запустите. SnapA подписана автором, но пока не прошла проверку Apple. Если macOS не может проверить разработчика, выберите «Системные настройки → Конфиденциальность и безопасность → Всё равно открыть» только при доверии к источнику.
 
 Для снимков разрешите запись экрана. Универсальный доступ нужен только для автоматической вставки. История хранится на Mac в зашифрованном виде. Если пароль скопирован как обычный текст, он может попасть в историю. Для таких случаев можно приостановить запись.
 
 </details>
 
 <details>
-<summary><b>Что нового в 2.0</b></summary>
+<summary><b>Что нового в 2.1</b></summary>
 
 При первом запуске SnapA автоматически включает загрузку подписанных обновлений. Они устанавливаются при выходе из SnapA. Отключить эту функцию можно в «Настройки → О SnapA». Прежние настройки сохраняются.
 
